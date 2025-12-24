@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Playwright / browser profiles (DO NOT COMMIT)
+brave_profile_ig/
+brave_profile_ig/**
+
+# Output data (generated)
+output/
+output/**
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
